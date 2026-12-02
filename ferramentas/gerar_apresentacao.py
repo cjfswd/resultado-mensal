@@ -4,7 +4,7 @@
 Uso:
     python gerar_apresentacao.py --dados dados.json --saida resultado.pptx [--template template.pptx] [--logo logo.png]
 
-- dados.json: números do mês e textos (veja references/schema-dados.md).
+- dados.json: números do mês e textos (veja plugin/skills/apresentacao-resultado-mensal/references/schema-dados.md).
 - template.pptx (opcional): layout/identidade visual da empresa. Sem template, usa um layout 16:9 limpo.
 - logo (opcional): imagem colocada no canto superior esquerdo de todos os slides de conteúdo.
 """

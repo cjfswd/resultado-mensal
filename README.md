@@ -6,47 +6,42 @@ Plugin para Claude que gera a **apresentação mensal de resultado financeiro** 
 
 - **Entrada de dados**: você anexa o balancete, a planilha de faturamento e, se quiser, a contagem de pacientes/clientes. Claude organiza tudo num `dados.json`.
 - **Entrada de layout**: você anexa o template `.pptx` da sua empresa e a logo (opcionais).
-- **Saída**: um `.pptx` com gráficos nativos e editáveis:
-  - faturamento mensal por frente de receita, com variação % mês a mês;
-  - balancete em tabelas;
-  - analítico por grupo de despesa;
-  - curva ABC das despesas;
-  - ticket médio da receita e ticket de custo por paciente;
-  - DRE em cascata;
-  - introduções, conclusões, análise SWOT e pontos de melhoria.
+- **Saída**: um `.pptx` com gráficos nativos e editáveis: faturamento mensal por frente com variação % mês a mês, balancete, analítico por grupo de despesa, curva ABC, ticket médio da receita e de custo por paciente, DRE em cascata, introduções, conclusões, análise SWOT e pontos de melhoria.
+
+## Estrutura do repositório
+
+- `plugin/`: o plugin (skill, especificação dos slides, formato dos dados e exemplo fictício).
+- `ferramentas/gerar_apresentacao.py`: gerador opcional em Python que produz o mesmo deck direto do `dados.json`, para uso fora do Claude ou para resultados idênticos todo mês.
 
 ## Instalação
 
 No Claude Code:
 
 ```
-/plugin install resultado-mensal --marketplace cjfswd/resultado-mensal
+/plugin marketplace add cjfswd/resultado-mensal
+/plugin install resultado-mensal@resultado-mensal
 ```
 
-No claude.ai, depois de aprovado na loja: procure "Resultado Mensal" no diretório de plugins. Também dá para baixar só a skill (pasta `skills/apresentacao-resultado-mensal`) compactada em ZIP e enviar em Customize > Skills > Upload a skill.
+No claude.ai, depois de aprovado no diretório: procure "Resultado Mensal" na lista de plugins. Também dá para compactar a pasta `plugin/skills/apresentacao-resultado-mensal` em ZIP e enviar em Customize > Skills > Upload a skill.
 
 ## Como usar
 
-Depois de instalar, peça algo como:
-
 > Monte a apresentação de resultado de setembro. Segue o balancete, a planilha de faturamento e o template da empresa.
 
-Claude vai pedir o que faltar, conferir os totais e entregar o arquivo.
+Claude pede o que faltar, confere os totais e entrega o arquivo.
 
-## Uso direto do script
+## Gerador opcional
 
 ```bash
 pip install python-pptx pillow
-python skills/apresentacao-resultado-mensal/scripts/gerar_apresentacao.py \
-  --dados skills/apresentacao-resultado-mensal/examples/dados-exemplo.json \
+python ferramentas/gerar_apresentacao.py \
+  --dados plugin/skills/apresentacao-resultado-mensal/examples/dados-exemplo.json \
   --saida exemplo.pptx [--template template.pptx] [--logo logo.png]
 ```
 
-O formato completo do arquivo de dados está em `skills/apresentacao-resultado-mensal/references/schema-dados.md`.
-
 ## Privacidade
 
-O plugin não envia dados para nenhum serviço externo. Todo o processamento acontece localmente no ambiente do Claude. O exemplo incluído usa uma empresa e números fictícios.
+O plugin não envia dados para nenhum serviço externo. O exemplo incluído usa uma empresa e números fictícios.
 
 ## Licença
 

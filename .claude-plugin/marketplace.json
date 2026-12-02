@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "resultado-mensal",
-      "source": "./",
+      "source": "./plugin",
       "description": "Gera a apresentação mensal de resultado financeiro em PowerPoint a partir do balancete e de um template de layout."
     }
   ]
