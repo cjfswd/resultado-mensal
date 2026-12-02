@@ -1,6 +1,9 @@
 {
   "name": "resultado-mensal",
-  "owner": {"name": "Antonio Carlos Del Castillo Junior"},
+  "description": "Plugins de relatórios financeiros para o Claude.",
+  "owner": {
+    "name": "Antonio Carlos Del Castillo Junior"
+  },
   "plugins": [
     {
       "name": "resultado-mensal",
