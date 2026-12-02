@@ -18,8 +18,7 @@ Plugin para Claude que gera a **apresentação mensal de resultado financeiro** 
 No Claude Code:
 
 ```
-/plugin marketplace add cjfswd/resultado-mensal
-/plugin install resultado-mensal@resultado-mensal
+/plugin install resultado-mensal --marketplace cjfswd/resultado-mensal
 ```
 
 No claude.ai, depois de aprovado no diretório: procure "Resultado Mensal" na lista de plugins. Também dá para compactar a pasta `plugin/skills/apresentacao-resultado-mensal` em ZIP e enviar em Customize > Skills > Upload a skill.
