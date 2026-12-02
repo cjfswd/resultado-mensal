@@ -1,0 +1,326 @@
+{
+  "empresa": "Clínica Exemplo",
+  "ano": 2026,
+  "mes_referencia": 9,
+  "layout": {
+    "x_min": 0.74,
+    "x_max": 12.6,
+    "cores": {
+      "primaria": "2E83C3",
+      "escura": "2C3C43",
+      "positivo": "2E946B",
+      "alerta": "E09F3E",
+      "negativo": "C0392B"
+    }
+  },
+  "frentes": [
+    {
+      "nome": "Convênio Alfa",
+      "descricao": "Atendimento domiciliar Convênio Alfa",
+      "faturamento_mensal": [
+        332380.0,
+        258370.0,
+        306680.0,
+        258080.0,
+        286410.0,
+        228870.0,
+        174310.0,
+        220970.0,
+        200470.0
+      ],
+      "receita_mes": 200470.0,
+      "pacientes": 18
+    },
+    {
+      "nome": "Convênio Beta",
+      "descricao": "Atendimento domiciliar Convênio Beta",
+      "faturamento_mensal": [
+        0,
+        0,
+        8240.0,
+        24560.0,
+        24730.0,
+        22600.0,
+        35970.0,
+        28110.0,
+        36740.0
+      ],
+      "receita_mes": 36740.0,
+      "pacientes": 50
+    },
+    {
+      "nome": "Particular",
+      "descricao": "Atendimento domiciliar particular",
+      "faturamento_mensal": [
+        0,
+        0,
+        0,
+        0,
+        8710.0,
+        26840.0,
+        25040.0,
+        17660.0,
+        18290.0
+      ],
+      "receita_mes": 18290.0,
+      "pacientes": 2
+    },
+    {
+      "nome": "Cuidadores",
+      "descricao": "Serviço de cuidadores",
+      "faturamento_mensal": [
+        15000,
+        15000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "receita_mes": 10000,
+      "pacientes": 2
+    }
+  ],
+  "despesas": {
+    "grupos": [
+      {
+        "nome": "Despesa Administrativa",
+        "nome_curto": "Administrativa",
+        "cor": "escura",
+        "contas": [
+          {
+            "nome": "Equipe administrativa",
+            "valor": 59220.0
+          },
+          {
+            "nome": "Aluguel",
+            "valor": 2856.0
+          },
+          {
+            "nome": "Condomínio",
+            "valor": 2394.0
+          },
+          {
+            "nome": "Energia elétrica",
+            "valor": 1108.8
+          },
+          {
+            "nome": "Passagens",
+            "valor": 789.6
+          },
+          {
+            "nome": "Material de limpeza",
+            "valor": 672.0
+          },
+          {
+            "nome": "Telefonia",
+            "valor": 336.0
+          },
+          {
+            "nome": "Material de escritório",
+            "valor": 252.0
+          },
+          {
+            "nome": "Internet",
+            "valor": 201.6
+          }
+        ]
+      },
+      {
+        "nome": "Despesa Operacional",
+        "nome_curto": "Operacional",
+        "cor": "primaria",
+        "contas": [
+          {
+            "nome": "Equipe terceirizada Convênio Alfa",
+            "valor": 68040.0
+          },
+          {
+            "nome": "Locação de equipamentos",
+            "valor": 17640.0
+          },
+          {
+            "nome": "Equipe terceirizada Convênio Beta",
+            "valor": 12936.0
+          },
+          {
+            "nome": "Equipe própria Convênio Alfa",
+            "valor": 9492.0
+          },
+          {
+            "nome": "Insumos",
+            "valor": 6636.0
+          },
+          {
+            "nome": "Equipe de cuidadores",
+            "valor": 6048.0
+          },
+          {
+            "nome": "Sistemas",
+            "valor": 4704.0
+          },
+          {
+            "nome": "Medicamentos",
+            "valor": 3444.0
+          },
+          {
+            "nome": "Equipe terceirizada Particular",
+            "valor": 3192.0
+          },
+          {
+            "nome": "Equipe própria Convênio Beta",
+            "valor": 2604.0
+          },
+          {
+            "nome": "Combustível",
+            "valor": 462.0
+          }
+        ]
+      },
+      {
+        "nome": "Imposto/Taxa",
+        "nome_curto": "Imposto/Taxa",
+        "cor": "alerta",
+        "contas": [
+          {
+            "nome": "Imposto sobre faturamento",
+            "valor": 52920.0
+          },
+          {
+            "nome": "Encargos",
+            "valor": 840.0
+          },
+          {
+            "nome": "IPTU",
+            "valor": 176.4
+          }
+        ]
+      }
+    ]
+  },
+  "sintetico": [
+    {
+      "grupo": "Despesa Administrativa",
+      "nome": "Equipe administrativa",
+      "valor": 59220.0
+    },
+    {
+      "grupo": "Despesa Administrativa",
+      "nome": "Estrutura do escritório",
+      "valor": 8610.0
+    },
+    {
+      "grupo": "Despesa Operacional",
+      "nome": "Equipes terceirizadas",
+      "valor": 84168.0
+    },
+    {
+      "grupo": "Despesa Operacional",
+      "nome": "Equipes próprias e cuidadores",
+      "valor": 18144.0
+    },
+    {
+      "grupo": "Despesa Operacional",
+      "nome": "Locação de equipamentos",
+      "valor": 17640.0
+    },
+    {
+      "grupo": "Despesa Operacional",
+      "nome": "Farmácia",
+      "valor": 10080.0
+    },
+    {
+      "grupo": "Despesa Operacional",
+      "nome": "Sistemas e outros",
+      "valor": 5166.0
+    },
+    {
+      "grupo": "Imposto/Taxa",
+      "nome": "Impostos e encargos",
+      "valor": 53936.4
+    }
+  ],
+  "dre": {
+    "deducoes": 53760.0,
+    "csp": 130032.0,
+    "despesas_operacionais": 73172.4,
+    "depreciacao": 0,
+    "resultado_financeiro": 0
+  },
+  "ticket_custo": {
+    "titulo": "Ticket médio por paciente ID",
+    "rotulo_base": "pacientes ID",
+    "base_pacientes": 45,
+    "categorias": [
+      {
+        "nome": "Medicamento",
+        "valor": 3444.0
+      },
+      {
+        "nome": "Insumo",
+        "valor": 6636.0
+      },
+      {
+        "nome": "Locação",
+        "valor": 17640.0
+      }
+    ],
+    "base_por_frente": [
+      {
+        "nome": "Convênio Alfa",
+        "pacientes": 9
+      },
+      {
+        "nome": "Convênio Beta",
+        "pacientes": 35
+      },
+      {
+        "nome": "Particular",
+        "pacientes": 1
+      }
+    ]
+  },
+  "textos": {
+    "resultado_resumo": "3º trimestre abaixo do 2º. Prioridade: estabilizar o Convênio Alfa e acelerar as demais frentes.",
+    "composicao_resumo": "A operação gera margem; estrutura e impostos a consomem.",
+    "swot": {
+      "forcas": [
+        "Custo assistencial controlado",
+        "Convênio Alfa com contrato sólido",
+        "Particular com maior margem direta"
+      ],
+      "fraquezas": [
+        "Margem líquida baixa",
+        "Estrutura administrativa pesada",
+        "Receita concentrada em um convênio"
+      ],
+      "oportunidades": [
+        "Convênio Beta em crescimento",
+        "Ampliar carteira particular",
+        "Renegociar locação"
+      ],
+      "ameacas": [
+        "Queda do Convênio Alfa no ano",
+        "Dependência de equipes terceirizadas",
+        "Carga tributária elevada"
+      ]
+    },
+    "melhorias": [
+      {
+        "titulo": "Diversificar a receita",
+        "texto": "Reduzir a dependência do maior convênio ampliando as demais frentes."
+      },
+      {
+        "titulo": "Revisar a estrutura administrativa",
+        "texto": "Avaliar produtividade e automação antes de novas contratações."
+      },
+      {
+        "titulo": "Renegociar a locação",
+        "texto": "Cotar fornecedores e comparar locar versus comprar."
+      }
+    ]
+  },
+  "receita_total": 265500.0
+}

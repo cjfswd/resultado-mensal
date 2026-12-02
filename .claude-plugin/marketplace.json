@@ -1,0 +1,11 @@
+{
+  "name": "resultado-mensal",
+  "owner": {"name": "Antonio Carlos Del Castillo Junior"},
+  "plugins": [
+    {
+      "name": "resultado-mensal",
+      "source": "./",
+      "description": "Gera a apresentação mensal de resultado financeiro em PowerPoint a partir do balancete e de um template de layout."
+    }
+  ]
+}

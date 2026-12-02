@@ -1,0 +1,10 @@
+{
+  "name": "resultado-mensal",
+  "version": "1.0.0",
+  "description": "Gera a apresentação mensal de resultado financeiro em PowerPoint a partir do balancete e de um template de layout: faturamento por frente, balancete, analítico, curva ABC, tickets médios, DRE, SWOT e pontos de melhoria.",
+  "author": {
+    "name": "Antonio Carlos Del Castillo Junior"
+  },
+  "license": "MIT",
+  "keywords": ["financeiro", "balancete", "apresentacao", "pptx", "dre", "curva-abc", "resultado"]
+}
